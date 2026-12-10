@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "179263757499",
+    "firebase_url": "https://dice-jockeys-default-rtdb.firebaseio.com",
+    "project_id": "dice-jockeys",
+    "storage_bucket": "dice-jockeys.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:179263757499:android:92de9581ff9686e40d9d9e",
+        "android_client_info": {
+          "package_name": "net.dicejockeys.Alpha"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "179263757499-j5bjgdpr8muu0f82srt19oesqqa5h755.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTxC0rHDkyRK07eA6DmpyAS_FjIbZGFd8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "179263757499-fe6i6aoh0h9f0608sbgpsfkqs1thisng.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "179263757499-032ssjtbemtbarm03tsv11rbo5repkha.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "net.dicejockeys.DELETEME"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,2646 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!29 &1
+OcclusionCullingSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_OcclusionBakeSettings:
+    smallestOccluder: 5
+    smallestHole: 0.25
+    backfaceThreshold: 100
+  m_SceneGUID: 00000000000000000000000000000000
+  m_OcclusionCullingData: {fileID: 0}
+--- !u!104 &2
+RenderSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 9
+  m_Fog: 0
+  m_FogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  m_FogMode: 3
+  m_FogDensity: 0.01
+  m_LinearFogStart: 0
+  m_LinearFogEnd: 300
+  m_AmbientSkyColor: {r: 0.212, g: 0.227, b: 0.259, a: 1}
+  m_AmbientEquatorColor: {r: 0.114, g: 0.125, b: 0.133, a: 1}
+  m_AmbientGroundColor: {r: 0.047, g: 0.043, b: 0.035, a: 1}
+  m_AmbientIntensity: 1
+  m_AmbientMode: 0
+  m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
+  m_SkyboxMaterial: {fileID: 10304, guid: 0000000000000000f000000000000000, type: 0}
+  m_HaloStrength: 0.5
+  m_FlareStrength: 1
+  m_FlareFadeSpeed: 3
+  m_HaloTexture: {fileID: 0}
+  m_SpotCookie: {fileID: 10001, guid: 0000000000000000e000000000000000, type: 0}
+  m_DefaultReflectionMode: 0
+  m_DefaultReflectionResolution: 128
+  m_ReflectionBounces: 1
+  m_ReflectionIntensity: 1
+  m_CustomReflection: {fileID: 0}
+  m_Sun: {fileID: 0}
+  m_IndirectSpecularColor: {r: 0.37100038, g: 0.37851635, b: 0.3573835, a: 1}
+  m_UseRadianceAmbientProbe: 0
+--- !u!157 &3
+LightmapSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 12
+  m_GIWorkflowMode: 1
+  m_GISettings:
+    serializedVersion: 2
+    m_BounceScale: 1
+    m_IndirectOutputScale: 1
+    m_AlbedoBoost: 1
+    m_EnvironmentLightingMode: 0
+    m_EnableBakedLightmaps: 1
+    m_EnableRealtimeLightmaps: 0
+  m_LightmapEditorSettings:
+    serializedVersion: 12
+    m_Resolution: 2
+    m_BakeResolution: 40
+    m_AtlasSize: 1024
+    m_AO: 0
+    m_AOMaxDistance: 1
+    m_CompAOExponent: 1
+    m_CompAOExponentDirect: 0
+    m_ExtractAmbientOcclusion: 0
+    m_Padding: 2
+    m_LightmapParameters: {fileID: 0}
+    m_LightmapsBakeMode: 1
+    m_TextureCompression: 1
+    m_FinalGather: 0
+    m_FinalGatherFiltering: 1
+    m_FinalGatherRayCount: 256
+    m_ReflectionCompression: 2
+    m_MixedBakeMode: 2
+    m_BakeBackend: 1
+    m_PVRSampling: 1
+    m_PVRDirectSampleCount: 32
+    m_PVRSampleCount: 512
+    m_PVRBounces: 2
+    m_PVREnvironmentSampleCount: 256
+    m_PVREnvironmentReferencePointCount: 2048
+    m_PVRFilteringMode: 1
+    m_PVRDenoiserTypeDirect: 1
+    m_PVRDenoiserTypeIndirect: 1
+    m_PVRDenoiserTypeAO: 1
+    m_PVRFilterTypeDirect: 0
+    m_PVRFilterTypeIndirect: 0
+    m_PVRFilterTypeAO: 0
+    m_PVREnvironmentMIS: 1
+    m_PVRCulling: 1
+    m_PVRFilteringGaussRadiusDirect: 1
+    m_PVRFilteringGaussRadiusIndirect: 5
+    m_PVRFilteringGaussRadiusAO: 2
+    m_PVRFilteringAtrousPositionSigmaDirect: 0.5
+    m_PVRFilteringAtrousPositionSigmaIndirect: 2
+    m_PVRFilteringAtrousPositionSigmaAO: 1
+    m_ExportTrainingData: 0
+    m_TrainingDataDestination: TrainingData
+    m_LightProbeSampleCountMultiplier: 4
+  m_LightingDataAsset: {fileID: 0}
+  m_LightingSettings: {fileID: 0}
+--- !u!196 &4
+NavMeshSettings:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_BuildSettings:
+    serializedVersion: 2
+    agentTypeID: 0
+    agentRadius: 0.5
+    agentHeight: 2
+    agentSlope: 45
+    agentClimb: 0.4
+    ledgeDropHeight: 0
+    maxJumpAcrossDistance: 0
+    minRegionArea: 2
+    manualCellSize: 0
+    cellSize: 0.16666667
+    manualTileSize: 0
+    tileSize: 256
+    accuratePlacement: 0
+    maxJobWorkers: 0
+    preserveTilesOutsideBounds: 0
+    debug:
+      m_Flags: 0
+  m_NavMeshData: {fileID: 0}
+--- !u!1 &12799539
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 12799540}
+  - component: {fileID: 12799543}
+  - component: {fileID: 12799542}
+  - component: {fileID: 12799541}
+  m_Layer: 5
+  m_Name: Viewport
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &12799540
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 12799539}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 260377204}
+  m_Father: {fileID: 1666182994}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: -17, y: 0}
+  m_Pivot: {x: 0, y: 1}
+--- !u!114 &12799541
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 12799539}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31a19414c41e5ae4aae2af33fee712f6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_ShowMaskGraphic: 0
+--- !u!114 &12799542
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 12799539}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 10917, guid: 0000000000000000f000000000000000, type: 3}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &12799543
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 12799539}
+  m_CullTransparentMesh: 0
+--- !u!1 &14605706
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 14605707}
+  - component: {fileID: 14605710}
+  - component: {fileID: 14605709}
+  - component: {fileID: 14605708}
+  m_Layer: 5
+  m_Name: Image
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &14605707
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 14605706}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 643947671}
+  m_RootOrder: 2
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0.5}
+  m_AnchorMax: {x: 0, y: 0.5}
+  m_AnchoredPosition: {x: 137, y: 0}
+  m_SizeDelta: {x: 90, y: 60}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &14605708
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 14605706}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_EffectColor: {r: 1, g: 1, b: 1, a: 1}
+  m_EffectDistance: {x: 2, y: -2}
+  m_UseGraphicAlpha: 1
+--- !u!114 &14605709
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 14605706}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &14605710
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 14605706}
+  m_CullTransparentMesh: 0
+--- !u!1 &60945371
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 60945372}
+  - component: {fileID: 60945375}
+  - component: {fileID: 60945374}
+  - component: {fileID: 60945373}
+  m_Layer: 5
+  m_Name: SelectCountryD
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &60945372
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 60945371}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 402384973}
+  - {fileID: 1314174343}
+  - {fileID: 1666182994}
+  - {fileID: 1843184090}
+  m_Father: {fileID: 1601815860}
+  m_RootOrder: 2
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 7.399971, y: -403}
+  m_SizeDelta: {x: 922.2, y: 292.8}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &60945373
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 60945371}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d0b652f32a2cc243917e4028fa0f046, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 1
+  m_Colors:
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 60945374}
+  m_Template: {fileID: 1666182994}
+  m_CaptionText: {fileID: 402384974}
+  m_CaptionImage: {fileID: 0}
+  m_ItemText: {fileID: 996994588}
+  m_ItemImage: {fileID: 14605709}
+  m_Value: 0
+  m_Options:
+    m_Options: []
+  m_OnValueChanged:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 257398432}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: SetSelectedCountry
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  m_AlphaFadeSpeed: 0.15
+--- !u!114 &60945374
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 60945371}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 7ff9c411ff6c54f418fede587f601826, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &60945375
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 60945371}
+  m_CullTransparentMesh: 0
+--- !u!1 &237136809
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 237136810}
+  - component: {fileID: 237136813}
+  - component: {fileID: 237136812}
+  - component: {fileID: 237136811}
+  m_Layer: 5
+  m_Name: Item Checkmark
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &237136810
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 237136809}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 643947671}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0.5}
+  m_AnchorMax: {x: 0, y: 0.5}
+  m_AnchoredPosition: {x: 43, y: 0}
+  m_SizeDelta: {x: 60, y: 60}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &237136811
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 237136809}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e19747de3f5aca642ab2be37e372fb86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_EffectColor: {r: 1, g: 1, b: 1, a: 1}
+  m_EffectDistance: {x: 2, y: -2}
+  m_UseGraphicAlpha: 1
+--- !u!114 &237136812
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 237136809}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &237136813
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 237136809}
+  m_CullTransparentMesh: 0
+--- !u!1 &257398411
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 257398415}
+  - component: {fileID: 257398432}
+  m_Layer: 0
+  m_Name: FlagManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &257398415
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 257398411}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 91.33667, y: 189.20831, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &257398432
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 257398411}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 48c79b5e0028da74db9bff5c9aeead50, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  CountryNameFlag:
+  - Countryname: Anonaymous
+    flagImage: {fileID: 21300000, guid: 174f0cb01cac89e4a85a7cc97741f77f, type: 3}
+  - Countryname: Afghanistan
+    flagImage: {fileID: 21300000, guid: c57ae994d76d09849b477cbe2262c41e, type: 3}
+  - Countryname: "\xC5land Islands"
+    flagImage: {fileID: 21300000, guid: db22601be019530458b9b89c14acf5c3, type: 3}
+  - Countryname: Albania
+    flagImage: {fileID: 21300000, guid: 331b22520d11a6c4f8b4a081df4cf8de, type: 3}
+  - Countryname: Algeria
+    flagImage: {fileID: 21300000, guid: bf0629f8f77e6dd4cb067b2bc8b0058e, type: 3}
+  - Countryname: American Samoa
+    flagImage: {fileID: 21300000, guid: 1f2faa58f8580db45a45be78b4d2b281, type: 3}
+  - Countryname: Andorra
+    flagImage: {fileID: 21300000, guid: 41937ea60a5683c4e948e2cc1a7cac14, type: 3}
+  - Countryname: Angola
+    flagImage: {fileID: 21300000, guid: 89bddeaa2777d1f42873316e80585f89, type: 3}
+  - Countryname: Anguilla
+    flagImage: {fileID: 21300000, guid: 0a7bb846acbf1ea4298d25fab6f39fb6, type: 3}
+  - Countryname: Antarctica
+    flagImage: {fileID: 21300000, guid: 038572e8182433148b84307933379c81, type: 3}
+  - Countryname: Antigua and Barbuda
+    flagImage: {fileID: 21300000, guid: 17b5cdc2c30e02140bddbd413920bb5a, type: 3}
+  - Countryname: Argentina
+    flagImage: {fileID: 21300000, guid: 5a35d76f5e6c972479615c880f5540c6, type: 3}
+  - Countryname: Armenia
+    flagImage: {fileID: 21300000, guid: 36dbca70872dc71498041cbf0136fd1a, type: 3}
+  - Countryname: Aruba
+    flagImage: {fileID: 21300000, guid: 4913f86048ae4244594d17bf0ba9f8d9, type: 3}
+  - Countryname: Australia
+    flagImage: {fileID: 21300000, guid: c9934edc0288705429e5f54144e6eebb, type: 3}
+  - Countryname: Austria
+    flagImage: {fileID: 21300000, guid: 8f3dc47dc320c3e41b2de7d9f7089832, type: 3}
+  - Countryname: Azerbaijan
+    flagImage: {fileID: 21300000, guid: fbba92c7bd2678a42ae0fb06d3c3ce40, type: 3}
+  - Countryname: Bahamas
+    flagImage: {fileID: 21300000, guid: e1deaa3df3ed26649ac4ee1afe2225d8, type: 3}
+  - Countryname: Bahrain
+    flagImage: {fileID: 21300000, guid: f0513d0f893e60a459249341a5c0b866, type: 3}
+  - Countryname: Bangladesh
+    flagImage: {fileID: 21300000, guid: 0032c33928643ac46a4b91560f2f238d, type: 3}
+  - Countryname: Barbados
+    flagImage: {fileID: 21300000, guid: a3cc6b3d8ee3ccc4ba4ac4ba3768c988, type: 3}
+  - Countryname: Belarus
+    flagImage: {fileID: 21300000, guid: 2c5a77a464205914ba4fac3e5278c562, type: 3}
+  - Countryname: Belgium
+    flagImage: {fileID: 21300000, guid: 0a4b78846631ea343ab1cb31177d9c1f, type: 3}
+  - Countryname: Belize
+    flagImage: {fileID: 21300000, guid: bf6ac06c46c9e824490e21940be93325, type: 3}
+  - Countryname: Benin
+    flagImage: {fileID: 21300000, guid: 8d83f6b0f0739764191dc3cca2a74c36, type: 3}
+  - Countryname: Bermuda
+    flagImage: {fileID: 21300000, guid: 56c59bc98fcb9544cb35f7e629d5150d, type: 3}
+  - Countryname: Bhutan
+    flagImage: {fileID: 21300000, guid: 5cb3edf79e3ac4a49ae3bc8d96759ce4, type: 3}
+  - Countryname: Bolivia
+    flagImage: {fileID: 21300000, guid: 7e29ba0b531b67447ad0a0037affe105, type: 3}
+  - Countryname: Bosnia and Herzegovina
+    flagImage: {fileID: 21300000, guid: fc9f5057f7230a641aa45eb0af70d5b5, type: 3}
+  - Countryname: Botswana
+    flagImage: {fileID: 21300000, guid: 4d82f2b50528c144199f5c01f655fba4, type: 3}
+  - Countryname: Bouvet Island
+    flagImage: {fileID: 21300000, guid: d8fba9499ca4c1d4f98912a2669533ef, type: 3}
+  - Countryname: Brazil
+    flagImage: {fileID: 21300000, guid: 686540caf037c7a4a9dd0fc00094efd8, type: 3}
+  - Countryname: British Virgin Islands
+    flagImage: {fileID: 21300000, guid: ede56c1fa8c72294ab29598609ecc3f6, type: 3}
+  - Countryname: Brunei
+    flagImage: {fileID: 21300000, guid: f19d42af142e06240aa6c63f815cb941, type: 3}
+  - Countryname: Bulgaria
+    flagImage: {fileID: 21300000, guid: dc1f99cc9fa05f74e8ec3200e783ae0d, type: 3}
+  - Countryname: Burkina Faso
+    flagImage: {fileID: 21300000, guid: d482dedd1cb7fda469a261031b2f2ecd, type: 3}
+  - Countryname: Burundi
+    flagImage: {fileID: 21300000, guid: 2a8e2e056fc624c4caa2c8ef6d042d3f, type: 3}
+  - Countryname: Cambodia
+    flagImage: {fileID: 21300000, guid: 92890c09b16c60a4bb998636f90bd251, type: 3}
+  - Countryname: Cameroon
+    flagImage: {fileID: 21300000, guid: 4a849e8a802357f499b36d132e7f8f8a, type: 3}
+  - Countryname: Canada
+    flagImage: {fileID: 21300000, guid: 547b5650d51faea4fa990803e3cbe8f3, type: 3}
+  - Countryname: Cape Verde
+    flagImage: {fileID: 21300000, guid: 35623d967cda5104bb96b9b5a53d80c1, type: 3}
+  - Countryname: Caribbean Netherlands
+    flagImage: {fileID: 21300000, guid: 075a38a3c94e6754ebf751abb38fab73, type: 3}
+  - Countryname: Cayman Islands
+    flagImage: {fileID: 21300000, guid: 3f4b7f21e9d1da5469cb6a938c7a29f6, type: 3}
+  - Countryname: Central African Republic
+    flagImage: {fileID: 21300000, guid: 48c0f333c99b8ad43ad763ed30c6429d, type: 3}
+  - Countryname: Chad
+    flagImage: {fileID: 21300000, guid: 31118828a44eba442bbee2b9bd90ff5c, type: 3}
+  - Countryname: Chile
+    flagImage: {fileID: 21300000, guid: 9cfd8680d7c24194e94f3cbd550364ba, type: 3}
+  - Countryname: China
+    flagImage: {fileID: 21300000, guid: 16e8bf0e162ac514c829be363fdccf7b, type: 3}
+  - Countryname: Christmas Island
+    flagImage: {fileID: 21300000, guid: c4b642425534c4748ae62540bf56993c, type: 3}
+  - Countryname: Cocos (Keeling) Islands
+    flagImage: {fileID: 21300000, guid: ee8a85d0b3e86b54b8025fae46dc3506, type: 3}
+  - Countryname: Colombia
+    flagImage: {fileID: 21300000, guid: d260e18c181d116499b1ea06efcc72c1, type: 3}
+  - Countryname: Comoros
+    flagImage: {fileID: 21300000, guid: 5d4b3812868f33f448ffd103c4d278ce, type: 3}
+  - Countryname: Cook Islands
+    flagImage: {fileID: 21300000, guid: 6a62336f83ed000499d701206213095f, type: 3}
+  - Countryname: Costa Rica
+    flagImage: {fileID: 21300000, guid: 98f2ab649b3c52a4da0206a84e53b2b0, type: 3}
+  - Countryname: Croatia
+    flagImage: {fileID: 21300000, guid: 7d3d8e9839a41164c98eb5086ef639b2, type: 3}
+  - Countryname: Cuba
+    flagImage: {fileID: 21300000, guid: f0c9986ebc33dbf4481c336de463d8bb, type: 3}
+  - Countryname: "Cura\xE7ao"
+    flagImage: {fileID: 21300000, guid: 5191ad9f9a7a066428fc40b90e7ce973, type: 3}
+  - Countryname: Cyprus
+    flagImage: {fileID: 21300000, guid: 9bae565c79851424e9f62d7bab955136, type: 3}
+  - Countryname: Czechia
+    flagImage: {fileID: 21300000, guid: 5a3f5572d0ef44945860eaa89b4c575d, type: 3}
+  - Countryname: Denmark
+    flagImage: {fileID: 21300000, guid: 37faebdd68c77374aa0dcd9da9d6b1c4, type: 3}
+  - Countryname: Djibouti
+    flagImage: {fileID: 21300000, guid: 308fa25699d59a3478bd2ed6c586cd69, type: 3}
+  - Countryname: Dominica
+    flagImage: {fileID: 21300000, guid: 2f94d30a8046a1544a1812f7662b077f, type: 3}
+  - Countryname: Dominican Republic
+    flagImage: {fileID: 21300000, guid: 706ee21a55f984a45839a1eb0c54a935, type: 3}
+  - Countryname: DR Congo
+    flagImage: {fileID: 21300000, guid: 718f5530a0b0e4c4890e0ced59ef5b9b, type: 3}
+  - Countryname: Ecuador
+    flagImage: {fileID: 21300000, guid: 734bcd616e2b6fb4d9e8b2965a461de1, type: 3}
+  - Countryname: Egypt
+    flagImage: {fileID: 21300000, guid: bf987eb124232964db2b1663eeb45399, type: 3}
+  - Countryname: England
+    flagImage: {fileID: 21300000, guid: 4c78e4797d56c0a4d9c592107cbe8bac, type: 3}
+  - Countryname: Equatorial Guinea
+    flagImage: {fileID: 21300000, guid: 4ad0ded95ecaa94429d337e69135eab7, type: 3}
+  - Countryname: Eritrea
+    flagImage: {fileID: 21300000, guid: d290ca0f9b5c8574593a73d0915e4868, type: 3}
+  - Countryname: Estonia
+    flagImage: {fileID: 21300000, guid: f95eceb9029f25b4db60bf3546cfd1f1, type: 3}
+  - Countryname: Eswatini
+    flagImage: {fileID: 21300000, guid: 8a29b29f7b108674a8982e5f7675d94c, type: 3}
+  - Countryname: Ethiopia
+    flagImage: {fileID: 21300000, guid: e6622eb3bb9d37748b8e21d83122d7e8, type: 3}
+  - Countryname: Falkland Islands
+    flagImage: {fileID: 21300000, guid: 2db045db5838ea947aedb66c1495cf2b, type: 3}
+  - Countryname: Faroe Islands
+    flagImage: {fileID: 21300000, guid: 52e59b6845f7c49428dfb3a9591f3fba, type: 3}
+  - Countryname: Fiji
+    flagImage: {fileID: 21300000, guid: ecac64178bf99f548a13c5f52233995c, type: 3}
+  - Countryname: Finland
+    flagImage: {fileID: 21300000, guid: a0fca616633c97748a663fa7beb6aff4, type: 3}
+  - Countryname: France
+    flagImage: {fileID: 21300000, guid: 064d40f2f07f28f4a94fdf63528e3540, type: 3}
+  - Countryname: French Guiana
+    flagImage: {fileID: 21300000, guid: fd2a83b8f11e1284696dd086f192155c, type: 3}
+  - Countryname: French Polynesia
+    flagImage: {fileID: 21300000, guid: c040649c068537643859db3f529d59f1, type: 3}
+  - Countryname: Gabon
+    flagImage: {fileID: 21300000, guid: 595bd4ce9e59c5349b676b7376bd1fed, type: 3}
+  - Countryname: Gambia
+    flagImage: {fileID: 21300000, guid: 63494b735efffcd4fad221799c4a6e75, type: 3}
+  - Countryname: Georgia
+    flagImage: {fileID: 21300000, guid: a12592cd5e580fa48970f02c8ce65830, type: 3}
+  - Countryname: Germany
+    flagImage: {fileID: 21300000, guid: a809c4def664ab84f8b75446d5bb2e8c, type: 3}
+  - Countryname: Ghana
+    flagImage: {fileID: 21300000, guid: c6e7f7ee71541cc47ba1c9d3790f77cd, type: 3}
+  - Countryname: Gibraltar
+    flagImage: {fileID: 21300000, guid: 0b907119df625ce458adbef1f8c3aadc, type: 3}
+  - Countryname: Greece
+    flagImage: {fileID: 21300000, guid: 6a0b555e03d6697478b1a540d4483551, type: 3}
+  - Countryname: Greenland
+    flagImage: {fileID: 21300000, guid: 510e803b85119dc4890aec4945419879, type: 3}
+  - Countryname: Grenada
+    flagImage: {fileID: 21300000, guid: 7ca69847b00dce74e9ca5ed6f2b874e8, type: 3}
+  - Countryname: Guadeloupe
+    flagImage: {fileID: 21300000, guid: 542ee5790266b264aa1a8cf605486883, type: 3}
+  - Countryname: Guam
+    flagImage: {fileID: 21300000, guid: 5ab97869d381e9a4d9bfcfbedb478a6b, type: 3}
+  - Countryname: Guatemala
+    flagImage: {fileID: 21300000, guid: 1934888d06113e646a2a194fd1438a71, type: 3}
+  - Countryname: Guernsey
+    flagImage: {fileID: 21300000, guid: a1c7e7925b681b749bd775a39564c394, type: 3}
+  - Countryname: Guinea
+    flagImage: {fileID: 21300000, guid: 6bdc50e02dd7a824c92e553ac07b962a, type: 3}
+  - Countryname: Guinea-Bissau
+    flagImage: {fileID: 21300000, guid: 4d03df49349234b43b564f03793f6bac, type: 3}
+  - Countryname: Guyana
+    flagImage: {fileID: 21300000, guid: ac8083d11663cd546bce2b9ee10e6ef0, type: 3}
+  - Countryname: Haiti
+    flagImage: {fileID: 21300000, guid: 394ced9d288855f4886ef232d4f5c59a, type: 3}
+  - Countryname: Heard Island
+    flagImage: {fileID: 21300000, guid: c0f7a4a2c314f6741a3b52e19e2e2b9f, type: 3}
+  - Countryname: Honduras
+    flagImage: {fileID: 21300000, guid: eb519763795b573429d5dc76296afc76, type: 3}
+  - Countryname: Hong Kong
+    flagImage: {fileID: 21300000, guid: d3d9161d40145e44ab7237cefd0fc87a, type: 3}
+  - Countryname: Hungary
+    flagImage: {fileID: 21300000, guid: d3f5e1127c431df41bd79cc546d72d8f, type: 3}
+  - Countryname: Iceland
+    flagImage: {fileID: 21300000, guid: c2ddbefd4db7b18428ff5e742308e046, type: 3}
+  - Countryname: India
+    flagImage: {fileID: 21300000, guid: 333c5ce4b7d534e44bade50e7054668b, type: 3}
+  - Countryname: Indonesia
+    flagImage: {fileID: 21300000, guid: ab0b53f4a79ca6345b0e596cdc3fa087, type: 3}
+  - Countryname: Iran
+    flagImage: {fileID: 21300000, guid: e927ac93cbb9e394fa5e787af7598120, type: 3}
+  - Countryname: Iraq
+    flagImage: {fileID: 21300000, guid: 9265242d43153524cbdb2f2d63533252, type: 3}
+  - Countryname: Ireland
+    flagImage: {fileID: 21300000, guid: 1c3da1f0e2256a14d8e3db61e477b8aa, type: 3}
+  - Countryname: Isle Man
+    flagImage: {fileID: 21300000, guid: 215a9793a93bfda439c76d4f19bbf143, type: 3}
+  - Countryname: Israel
+    flagImage: {fileID: 21300000, guid: 8c3d9dccd28c37845b8ef8b9113862b3, type: 3}
+  - Countryname: Italy
+    flagImage: {fileID: 21300000, guid: 6cc8766a8ca5ac542b9db39b49192784, type: 3}
+  - Countryname: Ivory Coast
+    flagImage: {fileID: 21300000, guid: b65320db2ed51a34588dfe38e7361369, type: 3}
+  - Countryname: Jamaica
+    flagImage: {fileID: 21300000, guid: b161db42ba5c9ad48a7e5c3192546978, type: 3}
+  - Countryname: Japan
+    flagImage: {fileID: 21300000, guid: 14a700d7f673dd44391a0e62f6352c89, type: 3}
+  - Countryname: Jersey
+    flagImage: {fileID: 21300000, guid: b0da6aea7617de64fa4e18b9c003022d, type: 3}
+  - Countryname: Jordan
+    flagImage: {fileID: 21300000, guid: e42197327e65c654fae6fbcc6d849299, type: 3}
+  - Countryname: Kazakhstan
+    flagImage: {fileID: 21300000, guid: f51bd24d8fb35f64882f2ea0d7fef534, type: 3}
+  - Countryname: Kenya
+    flagImage: {fileID: 21300000, guid: 226e63022142fec47be0cbae78257293, type: 3}
+  - Countryname: Kiribati
+    flagImage: {fileID: 21300000, guid: b50c2285c233f1847bd3a3a253364622, type: 3}
+  - Countryname: Kosovo
+    flagImage: {fileID: 21300000, guid: 37857b0161f7646458f94aacfa279fcc, type: 3}
+  - Countryname: Kuwait
+    flagImage: {fileID: 21300000, guid: 46c2e19fecd089d409cf0093b2df69b0, type: 3}
+  - Countryname: Kyrgyzstan
+    flagImage: {fileID: 21300000, guid: a87fe2adcbc8f2d4b8eab140cf6969d8, type: 3}
+  - Countryname: Laos National
+    flagImage: {fileID: 21300000, guid: dc400666a8116af4b827bfd127813045, type: 3}
+  - Countryname: Latvia
+    flagImage: {fileID: 21300000, guid: 6b3fce2708a7c4e439d719b5b12a88f6, type: 3}
+  - Countryname: Lebanon
+    flagImage: {fileID: 21300000, guid: 939734e6caa643b4aaa8eb5d1d042012, type: 3}
+  - Countryname: Lesotho
+    flagImage: {fileID: 21300000, guid: d6d6a81f75c33ca41addf7d50a9c6af6, type: 3}
+  - Countryname: Liberia
+    flagImage: {fileID: 21300000, guid: a46d0eb9d943d134e8fca1966a3a9cf4, type: 3}
+  - Countryname: Liechtenstein
+    flagImage: {fileID: 21300000, guid: 9472ec58e0b124e47bb2d273f2c35633, type: 3}
+  - Countryname: Lithuania
+    flagImage: {fileID: 21300000, guid: ff6060e2d81335f4dae57b7db7190789, type: 3}
+  - Countryname: Lusembourg
+    flagImage: {fileID: 21300000, guid: 96913106ccabdf4419405edcef6ccd5d, type: 3}
+  - Countryname: Macau
+    flagImage: {fileID: 21300000, guid: 1d5d97fd7c73a6242951aefac6f6076e, type: 3}
+  - Countryname: Madagascar
+    flagImage: {fileID: 21300000, guid: a630dc65164411f4c9a54332dc3efb6b, type: 3}
+  - Countryname: malawi
+    flagImage: {fileID: 21300000, guid: 0ed8c007e7ba6c943972ec947d058313, type: 3}
+  - Countryname: Malaysia
+    flagImage: {fileID: 21300000, guid: fd5d960fec121924c810db3a8148a4a6, type: 3}
+  - Countryname: Maldives
+    flagImage: {fileID: 21300000, guid: e4022399eba39464d876ad309ec0a06d, type: 3}
+  - Countryname: Mali
+    flagImage: {fileID: 21300000, guid: ccf9512345844724b9deefa1a56c6503, type: 3}
+  - Countryname: Malta
+    flagImage: {fileID: 21300000, guid: 87d1f3487d844914d97c1165be79fe88, type: 3}
+  - Countryname: Mariana
+    flagImage: {fileID: 21300000, guid: 513b651e1ce765e41b6456d6d47c3a49, type: 3}
+  - Countryname: Marshall Islands
+    flagImage: {fileID: 21300000, guid: 935b2935517c5aa46b6e5c811b305fd5, type: 3}
+  - Countryname: Martinique
+    flagImage: {fileID: 21300000, guid: ae4664f26238c454db002761d609af6e, type: 3}
+  - Countryname: Mauritania
+    flagImage: {fileID: 21300000, guid: 9cd98de637dd29e4aa97f23f3c039484, type: 3}
+  - Countryname: Mauritius
+    flagImage: {fileID: 21300000, guid: fb620de88b41ae64f87f365bcc8b8afd, type: 3}
+  - Countryname: Maxico
+    flagImage: {fileID: 21300000, guid: 9fc97eb467c0edc49ae79fc1ece58016, type: 3}
+  - Countryname: Micronesia
+    flagImage: {fileID: 21300000, guid: 71b26cf0ad3a5b64abe87312cfaf6d34, type: 3}
+  - Countryname: Moldova
+    flagImage: {fileID: 21300000, guid: 823f6107f03f6544c9230169cec91b8e, type: 3}
+  - Countryname: Monaco
+    flagImage: {fileID: 21300000, guid: 97792692a5f5ba843b214de92a71bc59, type: 3}
+  - Countryname: Mongolia
+    flagImage: {fileID: 21300000, guid: 6fba322d44132d840b5f6db56d1141df, type: 3}
+  - Countryname: Montenegro
+    flagImage: {fileID: 21300000, guid: 9f10366fc45b13e48b18ced19c68d387, type: 3}
+  - Countryname: Montserrat
+    flagImage: {fileID: 21300000, guid: 1248dc694ef3b2245affb1051a0aa2f6, type: 3}
+  - Countryname: Morocco
+    flagImage: {fileID: 21300000, guid: a5443cd3f26282a499c19004abed93c3, type: 3}
+  - Countryname: Mozambique
+    flagImage: {fileID: 21300000, guid: 91acc5e4321f0fa4f8afa2fc4f165bd1, type: 3}
+  - Countryname: Myanmar
+    flagImage: {fileID: 21300000, guid: 8fe9ac5aa8c98304995c85a144cd9424, type: 3}
+  - Countryname: Namibia
+    flagImage: {fileID: 21300000, guid: bfcdec9aa9958da4c84865c2c186c348, type: 3}
+  - Countryname: Nauru
+    flagImage: {fileID: 21300000, guid: ef891fd5e328d69479b8f051840088a6, type: 3}
+  - Countryname: Nepal
+    flagImage: {fileID: 21300000, guid: 0f0aeebb8725a6f478535a8ad4cf2dd7, type: 3}
+  - Countryname: Netherlands
+    flagImage: {fileID: 21300000, guid: 07cd91d58d4682246a6e3028dcec2f39, type: 3}
+  - Countryname: New Caledonia
+    flagImage: {fileID: 21300000, guid: 6095801d9319dba488ccd9cf2d9e9ed8, type: 3}
+  - Countryname: New Zealand
+    flagImage: {fileID: 21300000, guid: f8ad35d344352754eae601636ec71edf, type: 3}
+  - Countryname: Nicaragua
+    flagImage: {fileID: 21300000, guid: 0ed7908ba835aa54aa57f3673bf78573, type: 3}
+  - Countryname: Niger
+    flagImage: {fileID: 21300000, guid: 55c684dd235a4a84aaa66b257fba552a, type: 3}
+  - Countryname: Nigeria
+    flagImage: {fileID: 21300000, guid: 4fb82388cbd32434e87c4b984108f7a5, type: 3}
+  - Countryname: Niue
+    flagImage: {fileID: 21300000, guid: 1f04428c2810ec4439aa97f21dc5ba2f, type: 3}
+  - Countryname: Norfolk Island
+    flagImage: {fileID: 21300000, guid: 52bdfcda16485d2449422a9514528432, type: 3}
+  - Countryname: North Korea
+    flagImage: {fileID: 21300000, guid: e29b1c043e4b93b4da70f3c56b353bc2, type: 3}
+  - Countryname: North Macedonia
+    flagImage: {fileID: 21300000, guid: f53951c42259cbd42be718171068078b, type: 3}
+  - Countryname: Northern Ireland
+    flagImage: {fileID: 21300000, guid: e7717d634b1f35740bc210d8c1954326, type: 3}
+  - Countryname: Norway
+    flagImage: {fileID: 21300000, guid: f474033f87553194387f6450b93e17bf, type: 3}
+  - Countryname: Oman
+    flagImage: {fileID: 21300000, guid: c4ba49fc8ecb5ae498f11efbba88caa8, type: 3}
+  - Countryname: Pakistan
+    flagImage: {fileID: 21300000, guid: e7892757a4cdeba4eb76dd820204733e, type: 3}
+  - Countryname: Palau
+    flagImage: {fileID: 21300000, guid: b8d08ce872a7a34498ef67da4e552b68, type: 3}
+  - Countryname: Palestine
+    flagImage: {fileID: 21300000, guid: 64b55c5132e33cf4a9a833b6d7935b71, type: 3}
+  - Countryname: Panama
+    flagImage: {fileID: 21300000, guid: c6d271666f3ce15478ddafea83527784, type: 3}
+  - Countryname: Papua New Guinea
+    flagImage: {fileID: 21300000, guid: ee761236221a53642987443271eed326, type: 3}
+  - Countryname: Paraguay
+    flagImage: {fileID: 21300000, guid: fcb4e20dac1871f4bb7fdf273f96583f, type: 3}
+  - Countryname: Peru
+    flagImage: {fileID: 21300000, guid: 499bac90c95a7064cbdb31f04475eb91, type: 3}
+  - Countryname: Philippines
+    flagImage: {fileID: 21300000, guid: ca142499220d57c40a0575002572b5d1, type: 3}
+  - Countryname: Pitcairn Islands
+    flagImage: {fileID: 21300000, guid: 13bbe718cf5bead4aba6a0646d3f952a, type: 3}
+  - Countryname: Poland
+    flagImage: {fileID: 21300000, guid: a55ca1592b395b94eb1362940e6d09f8, type: 3}
+  - Countryname: Portugal
+    flagImage: {fileID: 21300000, guid: e03a0ee4919ca1a4daa2a75a4ad7fd37, type: 3}
+  - Countryname: Puerto Rico
+    flagImage: {fileID: 21300000, guid: b9d3b0fa24fb47a4fa38c52844a707de, type: 3}
+  - Countryname: Qatar
+    flagImage: {fileID: 21300000, guid: 2caeda61f289c5747a8894c60c185d65, type: 3}
+  - Countryname: Republic of the Congo
+    flagImage: {fileID: 21300000, guid: 44b6a0df5047e0649a69da14bde528c0, type: 3}
+  - Countryname: "R\xE9union"
+    flagImage: {fileID: 21300000, guid: 10c648306ce20cc45ae23da404e2049c, type: 3}
+  - Countryname: Romania
+    flagImage: {fileID: 21300000, guid: 6294a933400783949b3653c4999410e6, type: 3}
+  - Countryname: Russia
+    flagImage: {fileID: 21300000, guid: 165a69f3ddace1d4cb255e3ee7034e9f, type: 3}
+  - Countryname: Rwanda
+    flagImage: {fileID: 21300000, guid: 55f4d5a597a133b408054282a225b465, type: 3}
+  - Countryname: "Saint Barth\xE9lemy"
+    flagImage: {fileID: 21300000, guid: d80a2d8cd02d3954aa6691d7d5064276, type: 3}
+  - Countryname: Saint Helena
+    flagImage: {fileID: 21300000, guid: 1d7a2bee5f21ce0469e57a86bde144d1, type: 3}
+  - Countryname: Saint Kitts and Nevis
+    flagImage: {fileID: 21300000, guid: 043c96e1b582e0e4eb3c475a679ffb86, type: 3}
+  - Countryname: Saint Lucia
+    flagImage: {fileID: 21300000, guid: ebd4f18ea5336ee4a9820212a548a567, type: 3}
+  - Countryname: Saint Martin
+    flagImage: {fileID: 21300000, guid: a12fe7e17e01c4742a015974722b998d, type: 3}
+  - Countryname: Saint Pierre and Miquelon
+    flagImage: {fileID: 21300000, guid: 3fac0315da723f7409d00c5eb8f9b328, type: 3}
+  - Countryname: Saint Vincent
+    flagImage: {fileID: 21300000, guid: 3649a1878fc881a4fb9ae53152d04000, type: 3}
+  - Countryname: Salvador
+    flagImage: {fileID: 21300000, guid: 6ba72176dabd84043bf8f3a52c5c1f8e, type: 3}
+  - Countryname: Samoa
+    flagImage: {fileID: 21300000, guid: 47251ab806a4c194db7443ccdfdcc14a, type: 3}
+  - Countryname: San Marino
+    flagImage: {fileID: 21300000, guid: 8b7e530916941ff429d4bf28035c810d, type: 3}
+  - Countryname: "S\xE3o Tom\xE9 and Pr\xEDncipe"
+    flagImage: {fileID: 21300000, guid: 46f911c58d610494dba4c6fd4e67df9b, type: 3}
+  - Countryname: Saudi Arabia
+    flagImage: {fileID: 21300000, guid: cc9d9afa719e6484db099ded1d232e56, type: 3}
+  - Countryname: Scotland
+    flagImage: {fileID: 21300000, guid: 5e537de3a55307d4f8c8f8a78518da2d, type: 3}
+  - Countryname: Senegal
+    flagImage: {fileID: 21300000, guid: 190350b33792ba34ea068c700d80ff11, type: 3}
+  - Countryname: Serbia
+    flagImage: {fileID: 21300000, guid: 39f32d5c5a1123941af130720a7efee0, type: 3}
+  - Countryname: Seychelles
+    flagImage: {fileID: 21300000, guid: dc90f86ff2f4fd648a0c1f94d73f8497, type: 3}
+  - Countryname: Sierra Leone
+    flagImage: {fileID: 21300000, guid: dd8c4468e447b6042a1e080891f86368, type: 3}
+  - Countryname: Singapore
+    flagImage: {fileID: 21300000, guid: 63acfa98033a8ae45945e0c5b91407fc, type: 3}
+  - Countryname: Sint Maarten
+    flagImage: {fileID: 21300000, guid: e93587093b2309a4591a89f96d79bcb5, type: 3}
+  - Countryname: Slovakia
+    flagImage: {fileID: 21300000, guid: 7231ab428d809924f85307e1ea97962a, type: 3}
+  - Countryname: Slovenia
+    flagImage: {fileID: 21300000, guid: ff8b1e15525b22b48b33943a1a7a1b17, type: 3}
+  - Countryname: Solomon Islands
+    flagImage: {fileID: 21300000, guid: 9b263365eab35a0478c02252010f0352, type: 3}
+  - Countryname: Somalia
+    flagImage: {fileID: 21300000, guid: ffd7d5e55e04fd6498ce17ac34f5f7a8, type: 3}
+  - Countryname: South Africa
+    flagImage: {fileID: 21300000, guid: 17d901f33ece29a47a4eefa2121ba28f, type: 3}
+  - Countryname: South Georgia
+    flagImage: {fileID: 21300000, guid: 9db9dd579b3cbb54e9dc7a2ae081e818, type: 3}
+  - Countryname: South Korea
+    flagImage: {fileID: 21300000, guid: 353acad1d03f7084e962d1e4bd4f847f, type: 3}
+  - Countryname: South Sudan
+    flagImage: {fileID: 21300000, guid: bb68800048b675d448b820934bc60c83, type: 3}
+  - Countryname: Spain
+    flagImage: {fileID: 21300000, guid: 7cda8d48a6ebd3e47b17a0d86e8e9258, type: 3}
+  - Countryname: Sri Lanka
+    flagImage: {fileID: 21300000, guid: a26431feab1ad204cadac02c0616cc55, type: 3}
+  - Countryname: Sudan
+    flagImage: {fileID: 21300000, guid: c5849b95f96fb75428fa2cd635f15e18, type: 3}
+  - Countryname: Suriname
+    flagImage: {fileID: 21300000, guid: b1ac27e875cda5141b3cffbcb4f76c26, type: 3}
+  - Countryname: Svalbard and Jan Mayen
+    flagImage: {fileID: 21300000, guid: f9fb3b9de6e75cd4b84eea291eba1900, type: 3}
+  - Countryname: Sweden
+    flagImage: {fileID: 21300000, guid: 0c721cab4cd2a5e42ad28196bf425361, type: 3}
+  - Countryname: Switzerland
+    flagImage: {fileID: 21300000, guid: 410dcd34365554a4db2f06f536134646, type: 3}
+  - Countryname: Syria
+    flagImage: {fileID: 21300000, guid: 212f0f9278906e94f937aae95877377b, type: 3}
+  - Countryname: Taiwan
+    flagImage: {fileID: 21300000, guid: a4f9fbd669decdb4cac06abda52724d7, type: 3}
+  - Countryname: Tajikistan
+    flagImage: {fileID: 21300000, guid: b0e7b840073f649439e42347117af95a, type: 3}
+  - Countryname: Tanzania
+    flagImage: {fileID: 21300000, guid: a2eacd044ac240c40a0a04c8d491b237, type: 3}
+  - Countryname: Thailand
+    flagImage: {fileID: 21300000, guid: 8f43d42f87d379445af90ce66fa0d9a6, type: 3}
+  - Countryname: Timor-Leste
+    flagImage: {fileID: 21300000, guid: 98b41f21710645c4aaf543413d366479, type: 3}
+  - Countryname: Togo
+    flagImage: {fileID: 21300000, guid: a42662807595f764e8f8f7e6d45e6d08, type: 3}
+  - Countryname: Tokelau
+    flagImage: {fileID: 21300000, guid: ad680cfa83408424fa9efc33f07503d2, type: 3}
+  - Countryname: Tonga
+    flagImage: {fileID: 21300000, guid: 51b30d1d27cccd247a75f2bb6cb51079, type: 3}
+  - Countryname: Trinidad and Tobago
+    flagImage: {fileID: 21300000, guid: 262f81a27cddd7c4a8f7f510425f6207, type: 3}
+  - Countryname: Tunisia
+    flagImage: {fileID: 21300000, guid: dbd1a653ee8b9de4ab3075ec187e737d, type: 3}
+  - Countryname: Turkey
+    flagImage: {fileID: 21300000, guid: 20b8dee9ef2741c47b455d1d3448acf7, type: 3}
+  - Countryname: Turkmenistan
+    flagImage: {fileID: 21300000, guid: 9130537147f35364da9a9cbca1c9423e, type: 3}
+  - Countryname: Turks and Caicos Islands
+    flagImage: {fileID: 21300000, guid: 884a8bcf209cc274e9fd737307b595c1, type: 3}
+  - Countryname: Tuvalu
+    flagImage: {fileID: 21300000, guid: e5fd39b70958524438f9ab90f5e99997, type: 3}
+  - Countryname: Uganda
+    flagImage: {fileID: 21300000, guid: b8c9ee894798af3478cf0d49555ae8f1, type: 3}
+  - Countryname: Ukraine
+    flagImage: {fileID: 21300000, guid: 0a111a529973450478c53a26ba6c0283, type: 3}
+  - Countryname: United Arab Emirates
+    flagImage: {fileID: 21300000, guid: 3f27560df10231d48bc67a46ffb3e807, type: 3}
+  - Countryname: United Kingdom
+    flagImage: {fileID: 21300000, guid: b0fb66a249e902f40947865204fcc8e6, type: 3}
+  - Countryname: United States
+    flagImage: {fileID: 21300000, guid: 8c472d6e8601d24418cc9c74c2f2910f, type: 3}
+  - Countryname: Uruguay
+    flagImage: {fileID: 21300000, guid: d48e07698d76374439d87ffdd48b76ef, type: 3}
+  - Countryname: US Minor Outlying Islands
+    flagImage: {fileID: 21300000, guid: de12c11bfb88b2d4b83e4ff371cd1d74, type: 3}
+  - Countryname: US Virgin Islands
+    flagImage: {fileID: 21300000, guid: 6f8e754dbcfc8df4cbf3e487e91b4804, type: 3}
+  - Countryname: Uzbekistan
+    flagImage: {fileID: 21300000, guid: 258983b4b60a985468a34e801739c5b0, type: 3}
+  - Countryname: Vanuatu
+    flagImage: {fileID: 21300000, guid: 88738abefa4d223439b640cb77b9a33b, type: 3}
+  - Countryname: Vatican City
+    flagImage: {fileID: 21300000, guid: 94adb498866b3264fb78c946a6a36a09, type: 3}
+  - Countryname: Venezuela
+    flagImage: {fileID: 21300000, guid: 10fe2d16646627c4fa9e6dbd0aed2049, type: 3}
+  - Countryname: Vietnam
+    flagImage: {fileID: 21300000, guid: 3d5bc55edf589254fbce632fbcca2c04, type: 3}
+  - Countryname: Wales
+    flagImage: {fileID: 21300000, guid: 2eb23414a771ac847a145b739603b68d, type: 3}
+  - Countryname: Wallis and Futuna
+    flagImage: {fileID: 21300000, guid: 0af7deea119e10a4ba58382dcede2f54, type: 3}
+  - Countryname: Western Sahara
+    flagImage: {fileID: 21300000, guid: 53eaf91965ddca14990feccc0a8b9a7a, type: 3}
+  - Countryname: Yemen
+    flagImage: {fileID: 21300000, guid: 9f4dd25c417f90741aa58437d8b56918, type: 3}
+  - Countryname: Zambia
+    flagImage: {fileID: 21300000, guid: fc7000a743c16a54d8e7e6835e5369af, type: 3}
+  - Countryname: Zimbabwe
+    flagImage: {fileID: 21300000, guid: d574a5224f6fb2340b4a2f877f0c65d9, type: 3}
+  selectCountryD: {fileID: 60945373}
+  flagImg: {fileID: 1843184089}
+  UserAvatars: []
+  UserAvatarsMale: []
+  AvatarImg: {fileID: 0}
+  ContentT: {fileID: 0}
+  ContentTM: {fileID: 0}
+  AvatarPrefab: {fileID: 0}
+  avatarBox: {fileID: 0}
+--- !u!1 &260377203
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 260377204}
+  - component: {fileID: 260377206}
+  - component: {fileID: 260377205}
+  m_Layer: 5
+  m_Name: Content
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &260377204
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 260377203}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1383301654}
+  m_Father: {fileID: 12799540}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0.000061035156}
+  m_SizeDelta: {x: 0, y: 192.2}
+  m_Pivot: {x: 0.5, y: 1}
+--- !u!114 &260377205
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 260377203}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59f8146938fff824cb5fd77236b75775, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Padding:
+    m_Left: 0
+    m_Right: 0
+    m_Top: 50
+    m_Bottom: 20
+  m_ChildAlignment: 1
+  m_Spacing: 20
+  m_ChildForceExpandWidth: 0
+  m_ChildForceExpandHeight: 0
+  m_ChildControlWidth: 0
+  m_ChildControlHeight: 0
+  m_ChildScaleWidth: 0
+  m_ChildScaleHeight: 0
+  m_ReverseArrangement: 0
+--- !u!114 &260377206
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 260377203}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3245ec927659c4140ac4f8d17403cc18, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_HorizontalFit: 0
+  m_VerticalFit: 2
+--- !u!1 &370135967
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 370135968}
+  - component: {fileID: 370135970}
+  - component: {fileID: 370135969}
+  m_Layer: 5
+  m_Name: Handle
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &370135968
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 370135967}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 855369171}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 20, y: 20}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &370135969
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 370135967}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 3}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &370135970
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 370135967}
+  m_CullTransparentMesh: 0
+--- !u!1 &402384972
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 402384973}
+  - component: {fileID: 402384975}
+  - component: {fileID: 402384974}
+  m_Layer: 5
+  m_Name: Label
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &402384973
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 402384972}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 60945372}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0.5}
+  m_AnchorMax: {x: 0, y: 0.5}
+  m_AnchoredPosition: {x: 327.9, y: 23.7}
+  m_SizeDelta: {x: 374.7, y: 147.4}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &402384974
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 402384972}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 0.3764706, g: 0.3764706, b: 0.3764706, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FontData:
+    m_Font: {fileID: 12800000, guid: 1b9b50b2eba61974084379212d4256a9, type: 3}
+    m_FontSize: 14
+    m_FontStyle: 0
+    m_BestFit: 1
+    m_MinSize: 10
+    m_MaxSize: 53
+    m_Alignment: 3
+    m_AlignByGeometry: 0
+    m_RichText: 1
+    m_HorizontalOverflow: 0
+    m_VerticalOverflow: 0
+    m_LineSpacing: 1
+  m_Text: 
+--- !u!222 &402384975
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 402384972}
+  m_CullTransparentMesh: 0
+--- !u!1 &643947670
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 643947671}
+  - component: {fileID: 643947673}
+  - component: {fileID: 643947672}
+  m_Layer: 5
+  m_Name: Item Background
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &643947671
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 643947670}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 237136810}
+  - {fileID: 996994587}
+  - {fileID: 14605707}
+  m_Father: {fileID: 1383301654}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 1, y: 0.5}
+  m_AnchorMax: {x: 1, y: 0.5}
+  m_AnchoredPosition: {x: -373.05005, y: 0}
+  m_SizeDelta: {x: 711.1, y: 80}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &643947672
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 643947670}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 0}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 6d76b9675a61ad84fb49202e0fb0c1f6, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &643947673
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 643947670}
+  m_CullTransparentMesh: 0
+--- !u!1 &687617336
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 687617339}
+  - component: {fileID: 687617338}
+  - component: {fileID: 687617337}
+  m_Layer: 0
+  m_Name: EventSystem
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &687617337
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 687617336}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f231c4fb786f3946a6b90b886c48677, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_SendPointerHoverToParent: 1
+  m_HorizontalAxis: Horizontal
+  m_VerticalAxis: Vertical
+  m_SubmitButton: Submit
+  m_CancelButton: Cancel
+  m_InputActionsPerSecond: 10
+  m_RepeatDelay: 0.5
+  m_ForceModuleActive: 0
+--- !u!114 &687617338
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 687617336}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 76c392e42b5098c458856cdf6ecaaaa1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_FirstSelected: {fileID: 0}
+  m_sendNavigationEvents: 1
+  m_DragThreshold: 10
+--- !u!4 &687617339
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 687617336}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 2
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &763746572
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 763746573}
+  - component: {fileID: 763746576}
+  - component: {fileID: 763746575}
+  - component: {fileID: 763746574}
+  m_Layer: 5
+  m_Name: Scrollbar
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &763746573
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 763746572}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 855369171}
+  m_Father: {fileID: 1666182994}
+  m_RootOrder: 2
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 1, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: -35.329956}
+  m_SizeDelta: {x: 20, y: -35.33}
+  m_Pivot: {x: 1, y: 1}
+--- !u!114 &763746574
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 763746572}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a4db7a114972834c8e4117be1d82ba3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 1
+  m_Colors:
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 370135969}
+  m_HandleRect: {fileID: 370135968}
+  m_Direction: 2
+  m_Value: 0
+  m_Size: 1
+  m_NumberOfSteps: 0
+  m_OnValueChanged:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &763746575
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 763746572}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 3}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &763746576
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 763746572}
+  m_CullTransparentMesh: 0
+--- !u!1 &855369170
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 855369171}
+  m_Layer: 5
+  m_Name: Sliding Area
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &855369171
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 855369170}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 370135968}
+  m_Father: {fileID: 763746573}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: -20, y: -20}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!1 &996994586
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 996994587}
+  - component: {fileID: 996994589}
+  - component: {fileID: 996994588}
+  m_Layer: 5
+  m_Name: Item Label
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &996994587
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 996994586}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 643947671}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 1, y: 0.5}
+  m_AnchorMax: {x: 1, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 472.2, y: 70}
+  m_Pivot: {x: 1, y: 0.5}
+--- !u!114 &996994588
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 996994586}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 0, g: 0, b: 0, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FontData:
+    m_Font: {fileID: 12800000, guid: b9bfa54119fc8754587f872e9eabc7d8, type: 3}
+    m_FontSize: 14
+    m_FontStyle: 0
+    m_BestFit: 1
+    m_MinSize: 10
+    m_MaxSize: 60
+    m_Alignment: 3
+    m_AlignByGeometry: 0
+    m_RichText: 1
+    m_HorizontalOverflow: 0
+    m_VerticalOverflow: 0
+    m_LineSpacing: 1
+  m_Text: Option A
+--- !u!222 &996994589
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 996994586}
+  m_CullTransparentMesh: 0
+--- !u!1 &1195479607
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1195479608}
+  - component: {fileID: 1195479610}
+  - component: {fileID: 1195479609}
+  m_Layer: 5
+  m_Name: Panel
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1195479608
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1195479607}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1666182994}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: -0.000030517578, y: 38.7}
+  m_SizeDelta: {x: 0, y: 77.4}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1195479609
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1195479607}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 7ba2bb660a2d14748adfcd9b767d23e9, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1195479610
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1195479607}
+  m_CullTransparentMesh: 0
+--- !u!1 &1314174342
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1314174343}
+  - component: {fileID: 1314174345}
+  - component: {fileID: 1314174344}
+  m_Layer: 5
+  m_Name: Arrow
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1314174343
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1314174342}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 60945372}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 1, y: 0.5}
+  m_AnchorMax: {x: 1, y: 0.5}
+  m_AnchoredPosition: {x: -151, y: 17}
+  m_SizeDelta: {x: 60, y: 50}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1314174344
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1314174342}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 0.6886792, g: 0.6691883, b: 0.6691883, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 8b1e3cc39ef7b2849b96f3781514106e, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1314174345
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1314174342}
+  m_CullTransparentMesh: 0
+--- !u!1 &1383301653
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1383301654}
+  - component: {fileID: 1383301655}
+  m_Layer: 5
+  m_Name: Item
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1383301654
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1383301653}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 643947671}
+  m_Father: {fileID: 260377204}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 375.5, y: -50}
+  m_SizeDelta: {x: 728.6, y: 122.2}
+  m_Pivot: {x: 0.5, y: 1}
+--- !u!114 &1383301655
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1383301653}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9085046f02f69544eb97fd06b6048fe2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 1
+  m_Colors:
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 643947672}
+  toggleTransition: 1
+  graphic: {fileID: 237136812}
+  m_Group: {fileID: 0}
+  onValueChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_IsOn: 1
+--- !u!1 &1558718340
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1558718341}
+  - component: {fileID: 1558718343}
+  - component: {fileID: 1558718342}
+  m_Layer: 5
+  m_Name: SignUpLoginScreen
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1558718341
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1558718340}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1962245253}
+  m_Father: {fileID: 1722877872}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1558718342
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1558718340}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 0.0473923, g: 0.11107922, b: 0.6698113, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1558718343
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1558718340}
+  m_CullTransparentMesh: 0
+--- !u!1 &1601815859
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1601815860}
+  - component: {fileID: 1601815862}
+  - component: {fileID: 1601815861}
+  m_Layer: 5
+  m_Name: Box
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1601815860
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1601815859}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2021919882}
+  - {fileID: 1752799854}
+  - {fileID: 60945372}
+  m_Father: {fileID: 1962245253}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.086, y: 0.14600001}
+  m_AnchorMax: {x: 0.91700006, y: 0.82083404}
+  m_AnchoredPosition: {x: -1.0998535, y: 1.5}
+  m_SizeDelta: {x: -0.8000488, y: -2.1999512}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1601815861
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1601815859}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1601815862
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1601815859}
+  m_CullTransparentMesh: 0
+--- !u!1 &1666182993
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1666182994}
+  - component: {fileID: 1666182997}
+  - component: {fileID: 1666182996}
+  - component: {fileID: 1666182995}
+  m_Layer: 5
+  m_Name: Template
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!224 &1666182994
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1666182993}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1195479608}
+  - {fileID: 12799540}
+  - {fileID: 763746573}
+  m_Father: {fileID: 60945372}
+  m_RootOrder: 2
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 1}
+  m_AnchorMax: {x: 0.5, y: 1}
+  m_AnchoredPosition: {x: 2, y: -324}
+  m_SizeDelta: {x: 768, y: 1009.5}
+  m_Pivot: {x: 0.5, y: 1}
+--- !u!114 &1666182995
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1666182993}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1aa08ab6e0800fa44ae55d278d1423e3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Content: {fileID: 260377204}
+  m_Horizontal: 0
+  m_Vertical: 1
+  m_MovementType: 1
+  m_Elasticity: 0.1
+  m_Inertia: 1
+  m_DecelerationRate: 0.135
+  m_ScrollSensitivity: 1
+  m_Viewport: {fileID: 12799540}
+  m_HorizontalScrollbar: {fileID: 0}
+  m_VerticalScrollbar: {fileID: 763746574}
+  m_HorizontalScrollbarVisibility: 0
+  m_VerticalScrollbarVisibility: 2
+  m_HorizontalScrollbarSpacing: 0
+  m_VerticalScrollbarSpacing: -3
+  m_OnValueChanged:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &1666182996
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1666182993}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 0}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 7ba2bb660a2d14748adfcd9b767d23e9, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1666182997
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1666182993}
+  m_CullTransparentMesh: 0
+--- !u!1 &1722877868
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1722877872}
+  - component: {fileID: 1722877871}
+  - component: {fileID: 1722877870}
+  - component: {fileID: 1722877869}
+  m_Layer: 5
+  m_Name: Main_Canvas
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1722877869
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1722877868}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc42784cf147c0c48a680349fa168899, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_IgnoreReversedGraphics: 1
+  m_BlockingObjects: 0
+  m_BlockingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!114 &1722877870
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1722877868}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_UiScaleMode: 1
+  m_ReferencePixelsPerUnit: 100
+  m_ScaleFactor: 1
+  m_ReferenceResolution: {x: 1280, y: 720}
+  m_ScreenMatchMode: 0
+  m_MatchWidthOrHeight: 0
+  m_PhysicalUnit: 3
+  m_FallbackScreenDPI: 96
+  m_DefaultSpriteDPI: 96
+  m_DynamicPixelsPerUnit: 1
+  m_PresetInfoIsWorld: 0
+--- !u!223 &1722877871
+Canvas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1722877868}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_RenderMode: 0
+  m_Camera: {fileID: 0}
+  m_PlaneDistance: 100
+  m_PixelPerfect: 0
+  m_ReceivesEvents: 1
+  m_OverrideSorting: 0
+  m_OverridePixelPerfect: 0
+  m_SortingBucketNormalizedSize: 0
+  m_AdditionalShaderChannelsFlag: 0
+  m_SortingLayerID: 0
+  m_SortingOrder: 0
+  m_TargetDisplay: 0
+--- !u!224 &1722877872
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1722877868}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0, y: 0, z: 0}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1558718341}
+  m_Father: {fileID: 0}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0, y: 0}
+--- !u!1 &1752799853
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1752799854}
+  - component: {fileID: 1752799856}
+  - component: {fileID: 1752799855}
+  m_Layer: 5
+  m_Name: UserNameTitle
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1752799854
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1752799853}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1601815860}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -234.25, y: 377}
+  m_SizeDelta: {x: 315.8, y: 80}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1752799855
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1752799853}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 0.09411765, g: 0.5529412, b: 0.90588236, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FontData:
+    m_Font: {fileID: 12800000, guid: 1b9b50b2eba61974084379212d4256a9, type: 3}
+    m_FontSize: 14
+    m_FontStyle: 1
+    m_BestFit: 1
+    m_MinSize: 10
+    m_MaxSize: 50
+    m_Alignment: 3
+    m_AlignByGeometry: 0
+    m_RichText: 1
+    m_HorizontalOverflow: 0
+    m_VerticalOverflow: 0
+    m_LineSpacing: 1
+  m_Text: User Name
+--- !u!222 &1752799856
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1752799853}
+  m_CullTransparentMesh: 0
+--- !u!1 &1843184089
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1843184090}
+  - component: {fileID: 1843184092}
+  - component: {fileID: 1843184091}
+  m_Layer: 5
+  m_Name: Arrow (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1843184090
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1843184089}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 60945372}
+  m_RootOrder: 3
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 1, y: 0.5}
+  m_AnchorMax: {x: 1, y: 0.5}
+  m_AnchoredPosition: {x: -332, y: 22}
+  m_SizeDelta: {x: 135, y: 90}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1843184091
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1843184089}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 2f516c0e8cf7cb74cbf695565b89c9c8, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1843184092
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1843184089}
+  m_CullTransparentMesh: 0
+--- !u!1 &1962245252
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1962245253}
+  - component: {fileID: 1962245255}
+  - component: {fileID: 1962245254}
+  m_Layer: 5
+  m_Name: SignUpPage
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1962245253
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1962245252}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1601815860}
+  m_Father: {fileID: 1558718341}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1962245254
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1962245252}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 0}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1962245255
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1962245252}
+  m_CullTransparentMesh: 0
+--- !u!1 &2021919881
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2021919882}
+  - component: {fileID: 2021919884}
+  - component: {fileID: 2021919883}
+  m_Layer: 5
+  m_Name: CountryTtile
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &2021919882
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2021919881}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1601815860}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -281.9, y: -242.50005}
+  m_SizeDelta: {x: 220.5, y: 80}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &2021919883
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2021919881}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f7201a12d95ffc409449d95f23cf332, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 0.09411765, g: 0.5529412, b: 0.90588236, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FontData:
+    m_Font: {fileID: 12800000, guid: 1b9b50b2eba61974084379212d4256a9, type: 3}
+    m_FontSize: 14
+    m_FontStyle: 1
+    m_BestFit: 1
+    m_MinSize: 10
+    m_MaxSize: 50
+    m_Alignment: 3
+    m_AlignByGeometry: 0
+    m_RichText: 1
+    m_HorizontalOverflow: 0
+    m_VerticalOverflow: 0
+    m_LineSpacing: 1
+  m_Text: Country
+--- !u!222 &2021919884
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2021919881}
+  m_CullTransparentMesh: 0
